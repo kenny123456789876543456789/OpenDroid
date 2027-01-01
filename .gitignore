@@ -1,0 +1,22 @@
+# Build output
+/build/
+/out/
+/dist/
+
+# Compiled objects and binaries
+*.o
+*.a
+*.so
+*.ko
+*.bin
+*.elf
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local build and tool caches
+.cache/
